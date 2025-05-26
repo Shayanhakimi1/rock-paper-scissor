@@ -2,7 +2,7 @@
   "name": "rock-paper-scissors",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://[Shayanhakimi1].github.io/rock-paper-scissors",
+  "homepage": "https://shayanhakimi1.github.io/rock-paper-scissor",
   "dependencies": {
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
@@ -10,9 +10,9 @@
   },
   "scripts": {
     "start": "set NODE_OPTIONS=--openssl-legacy-provider && react-scripts start",
-    "build": "react-scripts build",
+    "build": "set NODE_OPTIONS=--openssl-legacy-provider && react-scripts build",
     "eject": "react-scripts eject",
-    "predeploy": "npm run build",
+    "predeploy": "set NODE_OPTIONS=--openssl-legacy-provider && npm run build",
     "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
